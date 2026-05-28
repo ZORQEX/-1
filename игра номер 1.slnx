@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="игра номер 1/игра номер 1.vcxproj" Id="b909c590-8f3a-422b-bc65-5955f64b2b91">
+    <Platform Solution="Release|x86" Project="x64" />
+  </Project>
+</Solution>
